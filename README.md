@@ -4,6 +4,13 @@ Trang landing page dành cho khách hàng của Morina, dùng để xem danh m�
 
 Không cần cài đặt phụ thuộc hay bước dựng: các tệp `index.html`, `styles.css`, `app.js` và `catalog-data.json` được triển khai trực tiếp.
 
+## Trang bio
+
+- Trang tổng hợp liên kết của shop nằm tại `/bio/` (`bio/index.html`, giao diện riêng trong `bio/bio.css`). Triển khai cả thư mục `bio` cùng các tệp ở gốc.
+- Trang bio dùng logo, phông chữ và tông xanh của landing page; có nút xem bộ sưu tập, Google Maps, TikTok, Facebook, Instagram và liên hệ Zalo hiện có.
+- Trang chủ có nút **Liên kết của shop** ở đầu trang. Trang bio hoạt động không cần JavaScript; các liên kết ngoài mở trong thẻ mới.
+- URL chính thức sau khi triển khai: `https://customer.morina.click/bio/`.
+
 ## Chạy trên máy
 
 Mở thư mục này bằng một máy chủ tĩnh. Ví dụ, với Node.js:
@@ -30,6 +37,7 @@ Mỗi lần đẩy thay đổi lên nhánh `main`, Cloudflare Pages sẽ tự đ
 
 ## Lưu ý
 
+- Video TikTok chỉ đường cũ trên trang chủ tạm được cất trong `template#directions-video-template`, không hiển thị hoặc tải iframe. Thay vào đó là thông báo chuyển mặt bằng từ 32 Hoàng Công Chất sang số 12 ngõ 214 Phú Diễn. Chỉ bật lại video khi đã có chỉ đường phù hợp với địa chỉ mới.
 - Mục Morina Lens dùng ảnh cục bộ `assets/morina-lens-dreammoon.png` do chủ shop cung cấp và nút liên kết trực tiếp đến shop `morina.store`, giữ nguyên các tham số trong URL Shopee đã cung cấp. Liên kết HTTPS cho phép hệ điều hành mở app Shopee khi đã cài và cho phép mở liên kết; nếu không, shop mở trên trình duyệt. Cần kiểm tra việc chuyển sang app trên điện thoại thật vì phụ thuộc cài đặt hệ điều hành và trình duyệt.
 - Hình sản phẩm hiện dùng các URL ngoài. Kiểm tra quyền truy cập công khai của ảnh trước khi phát hành.
 - Sau lần triển khai đầu tiên, có thể gắn tên miền riêng trong Cloudflare Pages rồi cấu hình DNS theo hướng dẫn Cloudflare.

@@ -1,0 +1,62 @@
+.bio-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 2.5rem 1rem;
+  background: radial-gradient(ellipse at 10% 5%, #dfeee0, transparent 55%), radial-gradient(ellipse at 95% 90%, #e4edda, transparent 50%), #f6f8f0;
+}
+
+.bio-shell {
+  width: min(100%, 35rem);
+  margin: 0 auto;
+  padding: 2rem 2.25rem 1.5rem;
+  border: 1px solid #dce6d7;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, .75);
+  box-shadow: 0 1.5rem 5rem rgba(29, 90, 58, .06);
+}
+
+.bio-intro { text-align: center; }
+.bio-logo { display: inline-block; overflow: hidden; width: 6.25rem; height: 6.25rem; border: 4px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px var(--border); }
+.bio-logo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bio-eyebrow { margin: 1.1rem 0 .35rem; color: var(--accent-dark); font-size: .65rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+.bio-intro h1 { display: inline-flex; position: relative; margin: 0; font-family: "Lora", Georgia, serif; font-size: 2.8rem; font-weight: 500; letter-spacing: -.05em; line-height: 1.25; }
+.bio-intro h1 span { position: absolute; top: .1rem; right: -1.25rem; color: var(--accent); font-family: Georgia, serif; font-size: 1.3rem; }
+.bio-description { margin: .65rem 0 1.7rem; color: #526b59; font-size: .82rem; line-height: 1.85; }
+
+.bio-links { display: grid; gap: .7rem; }
+.bio-link { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr) 1rem; align-items: center; gap: .9rem; min-height: 5rem; padding: .85rem 1rem; border: 1px solid var(--border); border-radius: 1rem; color: var(--ink); background: #fff; text-decoration: none; transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+.bio-icon { display: grid; width: 2.75rem; height: 2.75rem; place-items: center; border: 1px solid #e1ebdf; border-radius: .85rem; color: var(--deep); background: #f2f6ee; }
+.bio-icon svg { display: block; width: 1.4rem; height: 1.4rem; }
+.bio-link-copy { min-width: 0; }
+.bio-link-copy strong, .bio-link-copy small { display: block; }
+.bio-link-copy strong { font-size: .9rem; font-weight: 600; line-height: 1.5; }
+.bio-link-copy small { margin-top: .15rem; color: #607361; font-size: .69rem; line-height: 1.6; overflow-wrap: anywhere; }
+.bio-link-arrow { color: var(--accent-dark); font-size: 1.2rem; }
+.bio-link--featured { border-color: var(--deep); color: #fff; background: var(--deep); }
+.bio-link--featured .bio-icon { border-color: #64836a; color: #fff; background: #396e50; }
+.bio-link--featured .bio-link-copy small { color: #d8e8dc; }
+.bio-link--featured .bio-link-arrow { color: #e1eddb; }
+.bio-page a:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 4px; }
+
+.bio-footer { margin-top: 1.65rem; text-align: center; }
+.bio-footer p { margin: 0; color: #607361; font-size: .7rem; line-height: 1.7; }
+.bio-zalo { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; margin-top: .3rem; padding: .4rem .6rem; border-radius: .6rem; color: var(--deep); font-size: .8rem; font-weight: 600; text-decoration: none; }
+.bio-zalo img { display: block; }
+.bio-zalo:hover { background: var(--accent-soft); }
+.bio-footer .bio-signoff { margin-top: 1.35rem; padding-top: 1rem; border-top: 1px solid var(--border); font-family: "Lora", Georgia, serif; font-size: .78rem; }
+.bio-signoff span { margin-left: .2rem; color: var(--accent-dark); }
+
+@media (hover: hover) {
+  .bio-link:hover { transform: translateY(-2px); border-color: #95b599; box-shadow: 0 .4rem 1rem rgba(29, 90, 58, .09); }
+}
+
+@media (max-width: 600px) {
+  .bio-page { padding: 1.75rem 1rem 1rem; }
+  .bio-shell { max-width: 28rem; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+  .bio-link { gap: .75rem; padding-inline: .85rem; }
+  .bio-footer { margin-top: 1.4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bio-link { transition: none; }
+}

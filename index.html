@@ -88,9 +88,10 @@
             <small>Tiệm thuê đồ Hà Nội</small>
           </h1>
         </a>
+        <a class="bio-page-link" href="./bio/">Liên kết của shop <span aria-hidden="true">↗</span></a>
       </header>
 
-      <section class="hero-section" aria-label="Morina trên TikTok và liên hệ đặt lịch">
+      <section class="hero-section" aria-label="Thông báo địa chỉ mới và liên hệ đặt lịch tại Morina">
         <section class="featured-carousel" aria-label="Carousel năm mẫu trang phục nổi bật">
           <div id="featured-carousel-track" class="featured-carousel-track" role="list" aria-label="Năm mẫu trang phục nổi bật"></div>
         </section>
@@ -104,19 +105,26 @@
             </span>
             <span class="zalo-arrow" aria-hidden="true">↗</span>
           </a>
-          <div class="tiktok-video">
-            <p>Đường tới Morina</p>
-            <iframe
-              height="578"
-              width="325"
-              src="https://www.tiktok.com/player/v1/7685241849031707925?embed_from=webapp_share&amp;music_info=1&amp;description=1&amp;autoplay=1&amp;muted=1"
-              frameborder="0"
-              title="Đường tới tiệm thuê đồ Morina, các nàng lưu lại ngay để qua shop thuê đồ xinh nhé🥰 #morina #tiemthuedo #tiemthuedomorina #tiemthuedogiarehanoi"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
-              allowfullscreen
-            ></iframe>
-          </div>
+          <section class="relocation-notice" aria-labelledby="relocation-title">
+            <h2 id="relocation-title">Morina chuyển mặt bằng</h2>
+            <p>Tiệm chuyển mặt bằng từ 32 Hoàng Công Chất sang <strong>số 12 ngõ 214 Phú Diễn</strong></p>
+          </section>
+          <!-- Tạm cất video chỉ đường cũ trong template để không hiển thị hoặc tải iframe. -->
+          <template id="directions-video-template">
+            <div class="tiktok-video">
+              <p>Đường tới Morina</p>
+              <iframe
+                height="578"
+                width="325"
+                src="https://www.tiktok.com/player/v1/7685241849031707925?embed_from=webapp_share&amp;music_info=1&amp;description=1&amp;autoplay=1&amp;muted=1"
+                frameborder="0"
+                title="Đường tới tiệm thuê đồ Morina, các nàng lưu lại ngay để qua shop thuê đồ xinh nhé🥰 #morina #tiemthuedo #tiemthuedomorina #tiemthuedogiarehanoi"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </template>
         </div>
       </section>
 
@@ -146,7 +154,7 @@
         </div>
       </section>
 
-      <section class="catalog-panel" aria-label="Danh mục sản phẩm">
+      <section id="catalog" class="catalog-panel" aria-label="Danh mục sản phẩm">
         <div class="tab-list" role="tablist" aria-label="Loại sản phẩm">
           <button id="dress-tab" class="tab-button is-active" type="button" role="tab" aria-selected="true" aria-controls="dress-panel" data-tab="dress">Váy</button>
           <button id="accessory-tab" class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="accessory-panel" data-tab="accessories">Phụ kiện</button>
