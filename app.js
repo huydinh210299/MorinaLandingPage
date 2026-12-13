@@ -46,7 +46,9 @@ const getCachedImageUrl = (imageUrl) => {
 
     if (!fileId || !/^[A-Za-z0-9_-]{10,200}$/.test(fileId)) return imageUrl;
 
-    return `${IMAGE_PROXY_ORIGIN}/img/${fileId}?sz=${size}`;
+    const version = sourceUrl.searchParams.get("v") || "";
+    const versionQuery = /^[A-Za-z0-9_-]{1,64}$/.test(version) ? `&v=${version}` : "";
+    return `${IMAGE_PROXY_ORIGIN}/img/${fileId}?sz=${size}${versionQuery}`;
   } catch {
     return imageUrl;
   }
@@ -138,7 +140,8 @@ const getImagesByCode = (content) => {
     const fileId = row["Direct Image Link"]?.match(/[?&]id=([^&]+)/)?.[1]
       || row["View Link"]?.match(/\/d\/([^/]+)/)?.[1];
     if (category && ordinal && /^[A-Za-z0-9_-]{10,200}$/.test(fileId || "")) {
-      images.set(`${category}${String(Number(ordinal)).padStart(2, "0")}`, `https://drive.google.com/thumbnail?id=${fileId}&sz=w1000`);
+      const version = row["Direct Image Link"]?.match(/[?&]v=([A-Za-z0-9_-]{1,64})(?:&|$)/)?.[1];
+      images.set(`${category}${String(Number(ordinal)).padStart(2, "0")}`, `https://drive.google.com/thumbnail?id=${fileId}&sz=w1000${version ? `&v=${version}` : ""}`);
     }
   }
   return images;
@@ -361,7 +364,7 @@ tabs.forEach((tab, index) => {
 });
 
 Promise.all([
-  fetch("./catalog-data.json").then((response) => {
+  fetch("./catalog-data.json?v=20261213-images").then((response) => {
     if (!response.ok) throw new Error("Không thể tải danh mục.");
     return response.json();
   }),
@@ -372,7 +375,7 @@ Promise.all([
     })
     .then(getSizeByCode)
     .catch(() => new Map()),
-  fetch("./image_link.csv")
+  fetch("./image_link.csv?v=20261213-images")
     .then((response) => {
       if (!response.ok) throw new Error("Không thể tải ảnh sản phẩm.");
       return response.text();
