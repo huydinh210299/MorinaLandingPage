@@ -11,6 +11,7 @@ const CATEGORIES = [
   { code: "HN", name: "Hoa nhí" },
   { code: "M", name: "Mũ" },
   { code: "N", name: "Nón" },
+  { code: "SX", name: "Sườn xám" },
   { code: "T", name: "Túi" },
   { code: "VD", name: "Váy dài" },
   { code: "VN", name: "Váy ngắn" },
@@ -235,7 +236,8 @@ const createDressCard = (product) => {
   const details = document.createElement("div");
   details.className = "card-details";
   const sixHourPrice = document.createElement("strong");
-  sixHourPrice.textContent = `6 giờ: ${money.format(product.sixHPrice)}đ`;
+  const sixHourLabel = product.categoryCode === "SX" ? "6 giờ (thuê hỏa tốc)" : "6 giờ";
+  sixHourPrice.textContent = `${sixHourLabel}: ${money.format(product.sixHPrice)}đ`;
   const fullDayPrice = document.createElement("span");
   fullDayPrice.textContent = `1 ngày: ${money.format(product.fullDayPrice)}đ`;
   details.append(sixHourPrice, fullDayPrice);
@@ -364,7 +366,7 @@ tabs.forEach((tab, index) => {
 });
 
 Promise.all([
-  fetch("./catalog-data.json?v=20261213-images").then((response) => {
+  fetch("./catalog-data.json?v=20261213-images2").then((response) => {
     if (!response.ok) throw new Error("Không thể tải danh mục.");
     return response.json();
   }),
@@ -375,7 +377,7 @@ Promise.all([
     })
     .then(getSizeByCode)
     .catch(() => new Map()),
-  fetch("./image_link.csv?v=20261213-images")
+  fetch("./image_link.csv?v=20261213-images2")
     .then((response) => {
       if (!response.ok) throw new Error("Không thể tải ảnh sản phẩm.");
       return response.text();

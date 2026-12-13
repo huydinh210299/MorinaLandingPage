@@ -115,7 +115,7 @@
       "code": "AD11",
       "categoryCode": "AD",
       "categoryName": "Áo dài - Áo yếm",
-      "imageUrl": "https://drive.google.com/thumbnail?id=1ZAkX5fgkndruUKTGp-AvDuEG5AdKwuuL&sz=w1000&v=20261213",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1ZAkX5fgkndruUKTGp-AvDuEG5AdKwuuL&sz=w1000&v=20261213-images2",
       "sixHPrice": 85000,
       "fullDayPrice": 115000,
       "size": "",
@@ -3165,7 +3165,7 @@
       "code": "G22",
       "categoryCode": "G",
       "categoryName": "Giày",
-      "imageUrl": "https://drive.google.com/thumbnail?id=1ghs-jZirMDbtl7Xw7ZAXkxq5FzNi4cF6&sz=w1000&v=20261213",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1ghs-jZirMDbtl7Xw7ZAXkxq5FzNi4cF6&sz=w1000&v=20261213-images2",
       "sixHPrice": 35000,
       "fullDayPrice": 35000,
       "size": "38",
@@ -3428,6 +3428,176 @@
       "imageUrl": "https://drive.google.com/thumbnail?id=1UXTtlN4f6DhsqbXdMnzGDXrbnu9Gm9mV&sz=w1000",
       "sixHPrice": 20000,
       "fullDayPrice": 30000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX01",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1G6j7RCI3a9C4At5IlNFEiLunw5DGZ_Pw&sz=w1000",
+      "sixHPrice": 75000,
+      "fullDayPrice": 95000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX02",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1YHcfPx1AH1U3wjLNEPR5e4e-muJSdOgC&sz=w1000",
+      "sixHPrice": 90000,
+      "fullDayPrice": 115000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX03",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1UBvm7VYA44zSij38mo0ILgFn9CMySqjc&sz=w1000",
+      "sixHPrice": 95000,
+      "fullDayPrice": 120000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX04",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1-yOUg2xhQ4wXab6ndtUymIPxp9RVyuhD&sz=w1000",
+      "sixHPrice": 70000,
+      "fullDayPrice": 90000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX05",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1E64sls0M67co06Wzuhhj9a4ZAPBIQJXX&sz=w1000",
+      "sixHPrice": 75000,
+      "fullDayPrice": 95000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX06",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=177jykVoACA1SUCz_9o8aYzFiMm0k0yZ9&sz=w1000",
+      "sixHPrice": 70000,
+      "fullDayPrice": 90000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX07",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1EUgLNy2O3wWBo3eh9OqFawytl5mEKMug&sz=w1000",
+      "sixHPrice": 70000,
+      "fullDayPrice": 90000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX08",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1_xdfvh_xM054k_jIAVSm1ZW1iotYCppF&sz=w1000&v=20261213-images2",
+      "sixHPrice": 70000,
+      "fullDayPrice": 90000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX09",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1RMzL9IhOzb5xZdCzvKhYTLw8EBCfzLuE&sz=w1000",
+      "sixHPrice": 95000,
+      "fullDayPrice": 120000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX10",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1z375AzFrsSRbGgtOL1NxQMf77zOyK35d&sz=w1000",
+      "sixHPrice": 70000,
+      "fullDayPrice": 90000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX11",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1FtohFkFHSijiAgaavFeN7O4vF37Rcz7S&sz=w1000",
+      "sixHPrice": 120000,
+      "fullDayPrice": 140000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX12",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1XCkh2IGnpb-IKcxEFWz4JkbaC1yS5ImW&sz=w1000",
+      "sixHPrice": 95000,
+      "fullDayPrice": 120000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX13",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1xFyrhMIPj_yvvsOvYS1H2FVZ-E26MYnd&sz=w1000",
+      "sixHPrice": 95000,
+      "fullDayPrice": 120000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX14",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1qWe34shm3s9l2GjdAG0gqQLmMLS2r6at&sz=w1000",
+      "sixHPrice": 75000,
+      "fullDayPrice": 95000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX15",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1lu5EzMHctWaq4MziorUdqS1Hchgo7Z2k&sz=w1000",
+      "sixHPrice": 95000,
+      "fullDayPrice": 120000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX16",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1mxnQ3OaCaV70AGHRpM4uVjpUVYMjmH-b&sz=w1000",
+      "sixHPrice": 95000,
+      "fullDayPrice": 120000,
+      "size": "",
+      "isExcluded": false
+    },
+    {
+      "code": "SX17",
+      "categoryCode": "SX",
+      "categoryName": "Sườn xám",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1VOogH3wrWvRoKEq_1dKj9bNCtDymIpEd&sz=w1000",
+      "sixHPrice": 95000,
+      "fullDayPrice": 120000,
       "size": "",
       "isExcluded": false
     }
