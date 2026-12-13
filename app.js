@@ -22,7 +22,7 @@ const money = new Intl.NumberFormat("vi-VN");
 const grid = document.querySelector("#catalog-grid");
 const count = document.querySelector("#catalog-count");
 const pageLabel = document.querySelector("#catalog-page-label");
-const pagination = document.querySelector("#pagination");
+const paginationControls = [...document.querySelectorAll("[data-pagination]")];
 const categorySelect = document.querySelector("#category-select");
 const tabs = [...document.querySelectorAll("[role=tab]")];
 const imageModal = document.querySelector("#image-modal");
@@ -123,6 +123,32 @@ const applySizes = (catalog, sizeByCode) => ({
   dressProducts: catalog.dressProducts.map((product) => ({
     ...product,
     size: sizeByCode.get(product.code) || product.size || ""
+  }))
+});
+
+const getImagesByCode = (content) => {
+  const lines = content.replace(/^\uFEFF/, "").split(/\r?\n/).filter(Boolean);
+  const headers = parseCsvLine(lines.shift() || "").map((header) => header.trim());
+  const images = new Map();
+  for (const line of lines) {
+    const values = parseCsvLine(line);
+    const row = Object.fromEntries(headers.map((header, index) => [header, values[index]?.trim() || ""]));
+    const category = row["Folder Path"]?.split("/").pop()?.toUpperCase();
+    const ordinal = row["Original Name"]?.match(/^(\d+)/)?.[1];
+    const fileId = row["Direct Image Link"]?.match(/[?&]id=([^&]+)/)?.[1]
+      || row["View Link"]?.match(/\/d\/([^/]+)/)?.[1];
+    if (category && ordinal && /^[A-Za-z0-9_-]{10,200}$/.test(fileId || "")) {
+      images.set(`${category}${String(Number(ordinal)).padStart(2, "0")}`, `https://drive.google.com/thumbnail?id=${fileId}&sz=w1000`);
+    }
+  }
+  return images;
+};
+
+const applyImages = (catalog, imagesByCode) => ({
+  ...catalog,
+  dressProducts: catalog.dressProducts.map((product) => ({
+    ...product,
+    imageUrl: imagesByCode.get(product.code) || product.imageUrl
   }))
 });
 
@@ -262,7 +288,7 @@ const pageNumbers = (current, total) => {
   return [1, ...(middle[0] > 2 ? ["…"] : []), ...middle, ...(middle.at(-1) < total - 1 ? ["…"] : []), total];
 };
 
-const renderPagination = (total, currentPage) => {
+const renderPaginationControl = (pagination, total, currentPage) => {
   pagination.replaceChildren();
   const totalPages = Math.ceil(total / PAGE_SIZE);
   if (totalPages <= 1) return;
@@ -300,7 +326,7 @@ const render = () => {
   const noun = state.tab === "dress" ? "mẫu" : "phụ kiện";
   count.textContent = `${visibleItems.length} ${noun} đang hiển thị`;
   pageLabel.textContent = visibleItems.length > PAGE_SIZE ? `Trang ${activePage} / ${totalPages}` : "";
-  renderPagination(visibleItems.length, activePage);
+  paginationControls.forEach((pagination) => renderPaginationControl(pagination, visibleItems.length, activePage));
   renderCategories();
 };
 
@@ -345,10 +371,17 @@ Promise.all([
       return response.text();
     })
     .then(getSizeByCode)
+    .catch(() => new Map()),
+  fetch("./image_link.csv")
+    .then((response) => {
+      if (!response.ok) throw new Error("Không thể tải ảnh sản phẩm.");
+      return response.text();
+    })
+    .then(getImagesByCode)
     .catch(() => new Map())
 ])
-  .then(([catalog, sizeByCode]) => {
-    state.catalog = useCachedImageUrls(applySizes(catalog, sizeByCode));
+  .then(([catalog, sizeByCode, imagesByCode]) => {
+    state.catalog = useCachedImageUrls(applyImages(applySizes(catalog, sizeByCode), imagesByCode));
     renderFeaturedCarousel();
     render();
   })
