@@ -236,8 +236,7 @@ const createDressCard = (product) => {
   const details = document.createElement("div");
   details.className = "card-details";
   const sixHourPrice = document.createElement("strong");
-  const sixHourLabel = product.categoryCode === "SX" ? "6 giờ (thuê hỏa tốc)" : "6 giờ";
-  sixHourPrice.textContent = `${sixHourLabel}: ${money.format(product.sixHPrice)}đ`;
+  sixHourPrice.textContent = `6 giờ: ${money.format(product.sixHPrice)}đ`;
   const fullDayPrice = document.createElement("span");
   fullDayPrice.textContent = `1 ngày: ${money.format(product.fullDayPrice)}đ`;
   details.append(sixHourPrice, fullDayPrice);
