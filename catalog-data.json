@@ -3590,16 +3590,6 @@
       "fullDayPrice": 120000,
       "size": "",
       "isExcluded": false
-    },
-    {
-      "code": "SX17",
-      "categoryCode": "SX",
-      "categoryName": "Sườn xám",
-      "imageUrl": "https://drive.google.com/thumbnail?id=1VOogH3wrWvRoKEq_1dKj9bNCtDymIpEd&sz=w1000",
-      "sixHPrice": 95000,
-      "fullDayPrice": 120000,
-      "size": "",
-      "isExcluded": false
     }
   ],
   "accessories": [
