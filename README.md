@@ -7,7 +7,7 @@ Không cần cài đặt phụ thuộc hay bước dựng: các tệp `index.htm
 ## Trang bio
 
 - Trang tổng hợp liên kết của shop nằm tại `/bio/` (`bio/index.html`, giao diện riêng trong `bio/bio.css`). Triển khai cả thư mục `bio` cùng các tệp ở gốc.
-- Trang bio dùng logo, phông chữ và tông xanh của landing page; có nút xem bộ sưu tập, Google Maps, TikTok, Facebook, Instagram và liên hệ Zalo hiện có. Nút **Nhận lại tiền cọc** mở Zalo `0904543573` để khách nhắn sau khi trả đồ.
+- Trang bio dùng logo, phông chữ và tông xanh của landing page; có nút xem bộ sưu tập, Google Maps, TikTok, Facebook, Instagram và liên hệ Zalo hiện có. Nút **Zalo của shop** mở Zalo `0904543573` để khách nhắn sau khi trả đồ.
 - Trang chủ có nút **Liên kết của shop** ở đầu trang. Trang bio hoạt động không cần JavaScript; các liên kết ngoài mở trong thẻ mới.
 - URL chính thức sau khi triển khai: `https://customer.morina.click/bio/`.
 
@@ -37,7 +37,7 @@ Mỗi lần đẩy thay đổi lên nhánh `main`, Cloudflare Pages sẽ tự đ
 
 ## Lưu ý
 
-- Video TikTok chỉ đường cũ trên trang chủ tạm được cất trong `template#directions-video-template`, không hiển thị hoặc tải iframe. Thay vào đó là thông báo chuyển mặt bằng từ 32 Hoàng Công Chất sang số 12 ngõ 214 Phú Diễn. Chỉ bật lại video khi đã có chỉ đường phù hợp với địa chỉ mới.
+- Trang chủ hiển thị video TikTok chỉ đường đến địa chỉ 12 ngõ 214 Phú Diễn.
 - Mục Morina Lens dùng ảnh cục bộ `assets/morina-lens-dreammoon.png` do chủ shop cung cấp và nút liên kết trực tiếp đến shop `morina.store`, giữ nguyên các tham số trong URL Shopee đã cung cấp. Liên kết HTTPS cho phép hệ điều hành mở app Shopee khi đã cài và cho phép mở liên kết; nếu không, shop mở trên trình duyệt. Cần kiểm tra việc chuyển sang app trên điện thoại thật vì phụ thuộc cài đặt hệ điều hành và trình duyệt.
 - Hình sản phẩm hiện dùng các URL ngoài. Landing page đọc `image_link.csv` để cập nhật ảnh theo mã sản phẩm; nếu không tải được CSV, trang dùng ảnh trong `catalog-data.json`. Triển khai CSV cùng trang khi cập nhật ảnh. Kiểm tra quyền truy cập công khai của ảnh trước khi phát hành.
 - Khi thay nội dung ảnh nhưng giữ nguyên mã file Google Drive, thêm hoặc đổi `&v=YYYYMMDD` trong cột `Direct Image Link` của cả hai CSV (landing và admin), đồng thời cập nhật `v` trong URL ảnh dự phòng ở `catalog-data.json`. Mã phiên bản được giữ đến máy chủ ảnh để tránh dùng ảnh cũ trong cache. Khi phát hành, đổi phiên bản URL tải `app.js` trong `index.html` và URL tải CSV/JSON trong `app.js`; admin đồng bộ ảnh khi khởi động lại.

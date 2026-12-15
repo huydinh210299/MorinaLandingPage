@@ -75,10 +75,6 @@ button { font: inherit; }
 .zalo-mark { display: grid; width: 2.8rem; height: 2.8rem; place-items: center; overflow: hidden; }
 .zalo-mark img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .zalo-arrow { color: var(--accent-dark); font-size: 1.45rem; font-weight: 700; }
-.relocation-notice { width: min(100%, 31rem); padding: 1.4rem; border: 1px solid #b9dfc1; border-radius: 1.3rem; background: #edf5eb; box-shadow: 0 .7rem 1.6rem rgba(29, 90, 58, .08); }
-.relocation-notice h2 { margin: 0 0 .8rem; color: var(--deep); font-family: "Lora", Georgia, serif; font-size: 1.4rem; line-height: 1.4; }
-.relocation-notice p { margin: 0; font-size: .95rem; line-height: 1.8; }
-.relocation-notice strong { display: block; margin-top: .5rem; color: var(--deep); font-size: 1.2rem; line-height: 1.5; }
 .tiktok-video { justify-self: end; width: min(100%, 20rem); overflow: hidden; border: .45rem solid rgba(255, 255, 255, .8); border-radius: 1.3rem; background: #e8f2ea; box-shadow: 0 1.35rem 2.7rem rgba(29, 90, 58, .2); }
 .tiktok-video p { margin: 0; padding: .75rem .9rem; color: var(--ink); background: rgba(255, 255, 255, .92); font-family: "Lora", Georgia, serif; font-size: 1rem; font-weight: 600; }
 .tiktok-video iframe { display: block; width: 100%; height: auto; aspect-ratio: 325 / 578; border: 0; }
@@ -176,3 +172,7 @@ button { font: inherit; }
   .catalog-status { min-height: 3.25rem; }
   .page-label { font-size: .78rem !important; }
 }
+.back-to-top { position: fixed; z-index: 40; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); display: grid; width: 3rem; height: 3rem; place-items: center; border-radius: 50%; color: #fff; background: #235c3b; box-shadow: 0 4px 16px rgba(12, 45, 28, .25); font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+.back-to-top:hover { background: #123d27; }
+.back-to-top:focus-visible { outline: 3px solid #63ad79; outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
