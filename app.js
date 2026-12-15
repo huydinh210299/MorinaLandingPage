@@ -7,15 +7,15 @@ const CATEGORIES = [
   { code: "AD", name: "Áo dài - Áo yếm" },
   { code: "AL", name: "Áo lụa" },
   { code: "CB", name: "Chấm bi" },
-  { code: "G", name: "Giày" },
   { code: "HN", name: "Hoa nhí" },
-  { code: "M", name: "Mũ" },
-  { code: "N", name: "Nón" },
   { code: "SX", name: "Sườn xám" },
-  { code: "T", name: "Túi" },
   { code: "VD", name: "Váy dài" },
   { code: "VN", name: "Váy ngắn" },
-  { code: "ĐN", name: "Váy đen ngắn" }
+  { code: "ĐN", name: "Váy đen ngắn" },
+  { code: "G", name: "Giày" },
+  { code: "M", name: "Mũ" },
+  { code: "N", name: "Nón" },
+  { code: "T", name: "Túi" }
 ];
 
 const state = { tab: "dress", category: "ALL", page: { dress: 1, accessories: 1 }, catalog: null };
@@ -365,7 +365,7 @@ tabs.forEach((tab, index) => {
 });
 
 Promise.all([
-  fetch("./catalog-data.json?v=20261213-images2").then((response) => {
+  fetch("./catalog-data.json?v=20261215-al-category").then((response) => {
     if (!response.ok) throw new Error("Không thể tải danh mục.");
     return response.json();
   }),
