@@ -365,7 +365,7 @@ tabs.forEach((tab, index) => {
 });
 
 Promise.all([
-  fetch("./catalog-data.json?v=20261215-remove-sx17").then((response) => {
+  fetch("./catalog-data.json?v=20261216-prices-v3").then((response) => {
     if (!response.ok) throw new Error("Không thể tải danh mục.");
     return response.json();
   }),
