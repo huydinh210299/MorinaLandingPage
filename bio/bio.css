@@ -45,6 +45,8 @@
 .bio-zalo:hover { background: var(--accent-soft); }
 .bio-footer .bio-signoff { margin-top: 1.35rem; padding-top: 1rem; border-top: 1px solid var(--border); font-family: "Lora", Georgia, serif; font-size: .78rem; }
 .bio-signoff span { margin-left: .2rem; color: var(--accent-dark); }
+.bio-legal-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem 1rem; margin-top: 1rem; }
+.bio-legal-links a { color: var(--accent-dark); font-size: .68rem; font-weight: 600; text-underline-offset: .18em; }
 
 @media (hover: hover) {
   .bio-link:hover { transform: translateY(-2px); border-color: #95b599; box-shadow: 0 .4rem 1rem rgba(29, 90, 58, .09); }

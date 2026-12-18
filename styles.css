@@ -111,6 +111,23 @@ button { font: inherit; }
 .empty-state span { color: var(--accent); font-size: 1.7rem; }
 .empty-state p { margin: 0; }
 
+.site-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; padding: 1.2rem .25rem .5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; }
+.site-footer p { margin: 0; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+.site-footer a, .legal-content a { color: var(--accent-dark); font-weight: 700; text-underline-offset: .18em; }
+.site-footer a:hover, .legal-content a:hover { color: var(--deep); }
+.legal-shell { width: min(900px, calc(100% - 2rem)); margin: 0 auto; padding: 1.25rem 0 3rem; }
+.legal-content { margin-top: 2rem; padding: clamp(1.25rem, 4vw, 3rem); border: 1px solid var(--border); border-radius: 1.35rem; background: rgba(255, 255, 255, .92); box-shadow: 0 1.25rem 3.75rem rgba(23, 35, 60, .08); line-height: 1.8; }
+.legal-content h1 { margin: 0; font-family: "Lora", Georgia, serif; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.2; }
+.legal-content .legal-updated { margin: .75rem 0 2rem; color: var(--muted); font-size: .88rem; }
+.legal-content h2 { margin: 2rem 0 .55rem; color: var(--deep); font-size: 1.18rem; line-height: 1.45; }
+.legal-content p { margin: .65rem 0; }
+.legal-content ul { padding-left: 1.35rem; }
+.legal-content li + li { margin-top: .35rem; }
+.legal-contact { margin-top: 2rem !important; padding: 1rem 1.1rem; border-radius: .85rem; background: var(--accent-soft); }
+.legal-back { display: inline-flex; margin-top: 1.2rem; color: var(--accent-dark); font-size: .9rem; font-weight: 700; text-decoration: none; }
+.legal-back:hover { text-decoration: underline; text-underline-offset: .18em; }
+
 .pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem; padding: 1.4rem .25rem .25rem; }
 .pagination--top { padding: .25rem .25rem 1.4rem; }
 .pagination:empty { display: none; }
@@ -148,6 +165,7 @@ button { font: inherit; }
   .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
+  .site-footer { align-items: flex-start; flex-direction: column; }
   .lens-promo { grid-template-columns: 1fr; margin-bottom: 1.5rem; border-radius: 1rem; }
   .lens-promo-content { padding: 1.4rem; }
   .lens-shop-link { width: 100%; padding-inline: .8rem; text-align: center; }

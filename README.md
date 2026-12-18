@@ -11,6 +11,12 @@ Không cần cài đặt phụ thuộc hay bước dựng: các tệp `index.htm
 - Trang chủ có nút **Liên kết của shop** ở đầu trang. Trang bio hoạt động không cần JavaScript; các liên kết ngoài mở trong thẻ mới.
 - URL chính thức sau khi triển khai: `https://customer.morina.click/bio/`.
 
+## Chính sách và điều khoản
+
+- Chính sách quyền riêng tư: `/privacy-policy/`.
+- Điều khoản sử dụng: `/terms/`.
+- Hai trang là HTML tĩnh, được liên kết ở cuối trang chủ và trang bio, đồng thời có trong `sitemap.xml`.
+
 ## Chạy trên máy
 
 Mở thư mục này bằng một máy chủ tĩnh. Ví dụ, với Node.js:
