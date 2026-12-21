@@ -365,7 +365,7 @@ tabs.forEach((tab, index) => {
 });
 
 Promise.all([
-  fetch("./catalog-data.json?v=20261216-prices-v5").then((response) => {
+  fetch("./catalog-data.json?v=20261221-images-v1").then((response) => {
     if (!response.ok) throw new Error("Không thể tải danh mục.");
     return response.json();
   }),
@@ -376,7 +376,7 @@ Promise.all([
     })
     .then(getSizeByCode)
     .catch(() => new Map()),
-  fetch("./image_link.csv?v=20261215-remove-sx17")
+  fetch("./image_link.csv?v=20261221-images-v1")
     .then((response) => {
       if (!response.ok) throw new Error("Không thể tải ảnh sản phẩm.");
       return response.text();
